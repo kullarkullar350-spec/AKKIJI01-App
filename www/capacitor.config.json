@@ -1,0 +1,8 @@
+{
+  "appId": "com.akkiji01.royalcasino",
+  "appName": "AKKIJI01",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": true
+  }
+}
